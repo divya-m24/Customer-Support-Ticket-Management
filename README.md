@@ -80,4 +80,4 @@ The `tickets.csv` file contains 30 fictional sample tickets with different categ
 This is a local command-line learning project. It is designed for a single user and does not include login accounts, a web interface or a database server.
 
 ## Author
-Add your name here before publishing.
+M Divya.
