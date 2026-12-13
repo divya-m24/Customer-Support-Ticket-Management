@@ -1,0 +1,34 @@
+ticket_id,customer_id,customer_name,category,description,date_received,priority,status,resolution_note
+T001,C101,Aarav Sharma,Login,Unable to log in,2026-12-01,High,Resolved,customer issue resolved successfully after providing support
+T002,C102,Meera Rao,Payment,Payment deducted but order not placed,2026-12-01,High,In Progress,
+T003,C103,Rohan Das,Delivery,Package is delayed,2026-12-01,Medium,Pending,
+T004,C104,Ananya Iyer,Refund,Refund has not arrived,2026-12-02,High,Resolved,Refund processed successfully.
+T005,C105,Kabir Nair,Account,Need to update phone number,2026-12-02,Low,Open,
+T006,C106,Sara Khan,Product,Received damaged product,2026-12-02,High,In Progress,
+T007,C107,Ishaan Patel,Payment,Card payment failed,2026-12-03,Medium,Open,
+T008,C108,Diya Reddy,Delivery,Wrong delivery address,2026-12-03,Medium,Resolved,Address corrected and delivery rescheduled.
+T009,C109,Arjun Menon,Login,Password reset link not working,2026-12-03,Low,Pending,
+T010,C110,Nisha Gupta,Refund,Requesting order cancellation refund,2026-12-04,Medium,Open,
+T011,C111,Vikram Joshi,Account,Account is temporarily locked,2026-12-04,High,In Progress,
+T012,C112,Pooja Shah,Product,Product details are incorrect,2026-12-04,Low,Resolved,Product information was corrected.
+T013,C113,Aditya Kumar,Delivery,Tracking page is not updating,2026-12-05,Medium,Open,
+T014,C114,Ira Thomas,Payment,Duplicate payment issue,2026-12-05,High,Pending,
+T015,C115,Neil Verma,Account,Unable to change email address,2026-12-05,Low,Open,
+T016,C116,Tara Bose,Product,Missing item in package,2026-12-06,High,In Progress,
+T017,C117,Manav Singh,Login,Application keeps logging out,2026-12-06,Medium,Resolved,Session issue fixed.
+T018,C118,Aisha Paul,Refund,Refund status clarification,2026-12-06,Low,Open,
+T019,C119,Dev Malhotra,Delivery,Delivery person did not contact me,2026-12-07,Medium,Pending,
+T020,C120,Riya Kulkarni,Payment,Unable to download invoice,2026-12-07,Low,Resolved,Invoice sent to registered email.
+T021,C121,Karan Bhat,Account,Unable to verify account,2026-12-07,High,Open,
+T022,C122,Sana Ali,Product,Wrong product variant received,2026-12-08,Medium,In Progress,
+T023,C123,Rahul Jain,Delivery,Requesting delivery date change,2026-12-08,Low,Open,
+T024,C124,Maya George,Refund,Refund amount is incorrect,2026-12-08,High,Pending,
+T025,C125,Yash Sethi,Login,Two-factor code not received,2026-12-09,Medium,Open,
+T026,C126,Zoya Mirza,Payment,Wallet balance not updated,2026-12-09,Medium,Resolved,Wallet balance updated.
+T027,C127,Om Prakash,Account,Need help deleting account,2026-12-09,Low,Open,
+T028,C128,Kavya Rao,Product,Product warranty information needed,2026-12-10,Low,Resolved,Warranty details shared with customer.
+T029,C129,Siddharth Roy,Delivery,Package marked delivered but not received,2026-12-10,High,In Progress,
+T030,C130,Leah Dsouza,Refund,Refund request is still pending,2026-12-10,Medium,Open,
+T031,C131,divya,payment,unable to complete online payment.please check the transcation status,2026-12-13,Medium,Open,
+T032,C132,ananya sharma,technical support,the application is showing an error while processing the payment,2026-12-13,High,Open,
+T033,C133,Arjun kumar,delivery,the delivery status is not updating after placing the order,2026-12-13,Low,Open,
